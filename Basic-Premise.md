@@ -1,1 +1,1 @@
-# 
+The WeatherApp's main focus is to provide the user with information about a specific location's weather. 
