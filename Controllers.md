@@ -1,3 +1,3 @@
-# The application uses a few different controllers:
+
 ## coordController
 coordController.py is used to get a city's longitude and latitude when giver a city's name. This is done through a call to the API which includes the city's name. The answer to the call is a json file which includes information about the given city. From that json file we can exctract the information about the longitude and latitude and return it whenever the function is called.
