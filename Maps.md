@@ -1,1 +1,1 @@
-a
+The user has the ability to view the requested information depicted on maps.
