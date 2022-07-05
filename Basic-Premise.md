@@ -1,1 +1,0 @@
-The WeatherApp's main focus is to provide the user with information about a specific location's weather. This includes a description of the current weather, as well as the ability to see a weekly or hourly forecast. The application also offers the ability to see the aforemention data depicted on a map of the location's area. 
